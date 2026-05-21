@@ -1,0 +1,10 @@
+<?php
+
+    define("tenantId", '');
+    define("clientId", '');
+    define("clientSecret", '');
+    define("senderEmail", '');
+    define("senderPassword", '');
+
+?>
+	
