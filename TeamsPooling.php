@@ -6,10 +6,9 @@ require("config.php");
 $teams = new TeamsMessenger(
     tenantId:       tenantId,
     clientId:       clientId,
-    clientSecret:   clientSecret,
-    senderEmail:    senderEmail,
-    senderPassword: senderPassword
 );
+
+$teams->authenticateWithDeviceCode();
 
 // Read new messages
 $newMessages = $teams->getNewMessages();

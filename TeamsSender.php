@@ -6,10 +6,9 @@ require("config.php");
 $teams = new TeamsMessenger(
     tenantId:       tenantId,
     clientId:       clientId,
-    clientSecret:   clientSecret,
-    senderEmail:    senderEmail,
-    senderPassword: senderPassword
 );
+
+$teams->authenticateWithDeviceCode();
 
 // Send message
 $teams->sendMessage('info@example.com', 'Hello from PHP!');
